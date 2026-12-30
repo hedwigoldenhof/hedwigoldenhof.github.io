@@ -4,53 +4,53 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hedwig Oldenhof</title>
-  <meta name="description" content="Hedwig Oldenhof, PhD student at the Hasso Plattner Institute.">
+  <meta name="description" content="Hedwig Oldenhof, PhD student at the Hasso Plattner Institute, with a background in linguistics and artificial intelligence.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <!--
   HOW TO EDIT
-  Everything shaded yellow on the page is a placeholder. In this file it looks like:
-      <span class="todo">[something]</span>
-  Replace the whole thing, including the span tags, with your own text.
-  Links look like <a href="ADDRESS">text</a>. Replace "#" with the real address.
+  Change the text between the tags. Parts inside comment marks like these are
+  hidden: to show one, fill in the CAPITALS and delete the marks around it.
 -->
 
+<div class="banner"></div>
+
 <header>
+  <img class="photo" src="photo.jpg" alt="Portrait of Hedwig Oldenhof" width="160" height="160">
   <nav aria-label="Main">
+    <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#background">Background</a>
     <a href="#contact">Contact</a>
   </nav>
   <h1>Hedwig Oldenhof</h1>
+  <p class="role">PhD student at the <a href="https://hpi.de/en/">Hasso Plattner Institute</a></p>
 </header>
 
 <main>
-  <section class="row">
-    <!-- PHOTO: put photo.jpg next to this file, then replace the div below with:
-         <img class="photo" src="photo.jpg" alt="Hedwig Oldenhof"> -->
-    <div class="photo todo">[photo]</div>
-    <div class="intro">
-      <p>I am a PhD student at the <a href="https://hpi.de/en/">Hasso Plattner Institute</a> (HPI), supervised by <span class="todo">[supervisor]</span>.</p>
-      <p>My research is about <span class="todo">[your topic in one or two plain sentences]</span>.</p>
-      <p>My background combines linguistics and artificial intelligence.</p>
-    </div>
+  <section class="intro">
+    <p>I am a PhD student at the Hasso Plattner Institute (HPI) in Potsdam, Germany. My background combines linguistics and artificial intelligence, which I studied at Utrecht University.</p>
+    <!-- <p>My research is about YOUR TOPIC. I am supervised by SUPERVISOR.</p> -->
+    <p>Before my PhD, I was a research intern at the Dutch Language Institute (Instituut voor de Nederlandse Taal). In Utrecht, I worked on a computational linguistics project that used information theory to investigate whether word boundaries are informationally optimal across languages.</p>
   </section>
 
   <section class="row" id="news">
     <h2>News</h2>
-    <!-- Newest first. Copy a <div> to add an item. -->
+    <!-- Newest first. Copy a <div> line to add an item. -->
     <dl>
-      <div><dt><span class="todo">[date]</span></dt><dd>Our preprint <span class="todo">[title]</span> is online.</dd></div>
-      <div><dt>Nov 2026</dt><dd>I started my PhD at HPI.</dd></div>
+      <!-- <div><dt>MONTH YEAR</dt><dd>Our preprint <a href="LINK">TITLE</a> is online.</dd></div> -->
+      <div><dt>Nov 2026</dt><dd>I started my PhD at the Hasso Plattner Institute.</dd></div>
+      <div><dt>Jun 2026</dt><dd>I joined the Dutch Language Institute as a research intern.</dd></div>
     </dl>
   </section>
 
   <section class="row" id="publications">
     <h2>Publications</h2>
     <div>
-      <!-- Copy this <article> for each new paper. -->
+      <!-- Copy this <article> for each new paper. Replace each <span class="todo">...</span>
+           with your text, and put the paper's address in href="#". -->
       <article>
         <h3><a href="#"><span class="todo">[Preprint title]</span></a></h3>
         <p><span class="todo">[Authors]</span>. Preprint, <span class="todo">[year]</span>.</p>
@@ -60,27 +60,62 @@
 
   <section class="row" id="background">
     <h2>Background</h2>
-    <dl>
-      <div><dt>2026–now</dt><dd>PhD, Hasso Plattner Institute</dd></div>
-      <div><dt><span class="todo">[years]</span></dt><dd>MSc Artificial Intelligence, <span class="todo">[university]</span></dd></div>
-      <div><dt><span class="todo">[years]</span></dt><dd>MA Linguistics, <span class="todo">[university]</span></dd></div>
-      <div><dt><span class="todo">[years]</span></dt><dd>BSc Artificial Intelligence, <span class="todo">[university]</span></dd></div>
-      <div><dt><span class="todo">[years]</span></dt><dd>BA Dutch, <span class="todo">[university]</span></dd></div>
-    </dl>
+    <!-- Work and study in one list, newest first. -->
+    <div>
+      <article>
+        <h3>PhD Student</h3>
+        <p>Hasso Plattner Institute, Nov 2026 – present</p>
+      </article>
+      <article>
+        <h3>Research Intern</h3>
+        <p>Dutch Language Institute, Jun – Aug 2026</p>
+      </article>
+      <article>
+        <h3>Research MA Linguistics</h3>
+        <p>Utrecht University, 2023 – 2026</p>
+      </article>
+      <article>
+        <h3>MSc Artificial Intelligence</h3>
+        <p>Utrecht University, 2024 – 2026</p>
+      </article>
+      <article>
+        <h3>Student Assistant</h3>
+        <p>Utrecht University, Feb 2024 – Aug 2025</p>
+        <p>Created and maintained the website of the Computational Linguistics Research Group, and organised shadowing days for the BSc Artificial Intelligence.</p>
+      </article>
+      <article>
+        <h3>Research Assistant</h3>
+        <p>Utrecht University, Feb – Jul 2025</p>
+      </article>
+      <article>
+        <h3>Teaching Assistant</h3>
+        <p>Utrecht University, Feb 2024 – Apr 2025</p>
+      </article>
+      <article>
+        <h3>Exchange semester</h3>
+        <p>National University of Singapore, Jan – May 2023</p>
+      </article>
+      <article>
+        <h3>BSc Artificial Intelligence</h3>
+        <p>Utrecht University, 2020 – 2023</p>
+      </article>
+      <article>
+        <h3>BA Dutch Language and Literature</h3>
+        <p>Utrecht University, 2019 – 2022</p>
+      </article>
+    </div>
   </section>
 
   <section class="row" id="contact">
     <h2>Contact</h2>
-    <div>
-      <p><span class="todo">[work email]</span></p>
-      <!-- Delete any you don't use. -->
-      <p class="links">
-        <a href="#"><span class="todo">Google Scholar</span></a>
-        <a href="#"><span class="todo">GitHub</span></a>
-        <a href="#"><span class="todo">LinkedIn</span></a>
-        <a href="#"><span class="todo">CV (PDF)</span></a>
-      </p>
-    </div>
+    <p class="links">
+      <!-- <a href="mailto:EMAIL">EMAIL</a> -->
+      <a href="https://www.linkedin.com/in/hedwig-oldenhof-4781a01ba/">LinkedIn</a>
+      <a href="https://github.com/hedwigol">GitHub</a>
+      <!-- Google Scholar: replace # with your profile address, then delete class="todo". -->
+      <a class="todo" href="#">Google Scholar</a>
+      <!-- <a href="cv.pdf">CV (PDF)</a> -->
+    </p>
   </section>
 </main>
 
